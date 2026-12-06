@@ -1,0 +1,15 @@
+
+# Workspace Eclipse
+.metadata/
+
+# File compilati Java
+*.class
+bin/
+
+# File temporanei
+*.log
+*.tmp
+
+# File di sistema Windows
+Thumbs.db
+Desktop.ini
